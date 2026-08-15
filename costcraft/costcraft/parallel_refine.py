@@ -18,7 +18,7 @@ Stage 3 — ``hierarchical_merge(patches, base_skill) -> evolved_skill_md``:
 ``include_cost_in_tracecard=False`` ablates the cost signal: analysts
 see TraceCards with ``total_cost_usd = 0`` and ``cost_usd`` stripped
 from ``top_cost_spans``. This matches the No-cost-attribution condition
-reported in the paper.
+described in the design notes.
 """
 from __future__ import annotations
 import asyncio
